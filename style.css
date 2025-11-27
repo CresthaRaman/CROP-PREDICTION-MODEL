@@ -1,0 +1,132 @@
+/* Background and layout */
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: 'Arimo', sans-serif;
+  background-image: url("farm.jpg");
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* Dark overlay to make content stand out */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 0;
+}
+
+/* Card container */
+.login {
+  position: relative;
+  z-index: 1;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 35px 40px 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  max-width: 420px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Title styling */
+.title {
+  font-family: 'Pacifico', cursive;
+  text-align: center;
+  margin: 0 0 25px 0;
+  font-size: 28px;
+  color: #2e7d32;
+}
+
+/* Form layout */
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 6px 0;
+  box-sizing: border-box;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: border 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+input::placeholder {
+  color: #777;
+}
+
+input:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 4px rgba(76, 175, 80, 0.7);
+  background-color: #f9fff9;
+}
+
+/* Button */
+button {
+  background-color: #4caf50;
+  color: white;
+  padding: 12px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 6px;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  font-size: 16px;
+  width: 100%;
+  cursor: pointer;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  transition: background-color 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  background-color: #43a047;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(1px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Prediction text */
+#predi {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 20px;
+  color: #ffffff;
+  padding: 10px 12px;
+  border-radius: 8px;
+  background: rgba(46, 125, 50, 0.9);
+  min-height: 24px; /* space reserved even when empty */
+}
+
+/* Small screen responsiveness */
+@media (max-width: 480px) {
+  .login {
+    margin: 20px;
+    padding: 25px 20px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  #predi {
+    font-size: 18px;
+  }
+}
