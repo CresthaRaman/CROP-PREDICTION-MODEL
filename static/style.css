@@ -1,0 +1,120 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+main{
+  width: 100vw;
+  height: 100vh;
+  border: 2px solid red;
+  padding: 25px;
+}
+
+main{
+  background: linear-gradient(to top, #386641, #6A994E, #A7C957, #F2E8CF);
+  /* background: url(farm.jpg) center center no-repeat; */
+  /* background-size: cover; */
+}
+
+h1{
+  font-size: 50px;
+  place-self: center;
+  background: linear-gradient(to right, #386641, #6A994E, #A7C957, #BC4749);
+  background-clip: text;
+  color: transparent;
+}
+
+h3{
+  place-self: center;
+  background: linear-gradient(to right, #386641, #6A994E, #A7C957, #BC4749);
+  background-clip: text;
+  color: transparent;
+}
+
+form{
+  margin-top: 50px;
+  width: 50vw;
+  place-self: center;
+  /* padding: 25px; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  overflow: visible;
+}
+
+fieldset{
+  padding: 25px;
+  border-radius: 1rem;
+  background: linear-gradient(to right, #386641,#BC4749);
+  background-clip: text;
+  color: transparent;
+  border: 2px solid #F2E8CF;
+  /* display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 25px;
+  justify-content: space-evenly; */
+}
+
+legend{
+  font-size: 40px;
+  background: linear-gradient(to right, #386641, #6A994E);
+  background-clip: text;
+  color: transparent;
+}
+
+label{
+  font-size: x-large;
+  color: white;
+}
+
+input{
+  /* margin: 25px; */
+  border: 2px solid #444444;
+  border-radius: 0.75rem;
+  padding: 5px;
+  font-size: large;
+  text-overflow: hidden;
+  outline: none;
+  place-self: center;
+  background: linear-gradient(to top, rgba(56, 102, 65, 0.25), rgba(106, 153, 78, 0.25), rgba(167, 201, 87, 0.25));
+}
+
+input::placeholder{
+  color: rgba(0, 0, 255, 0.25);
+}
+
+button{
+  all: unset;
+  font-size: larger;
+  padding: 5px 10px 5px 10px;
+  border: 2px solid #F2E8CF;
+  border-radius: 1rem;
+  color: white;
+  background: rgba(85, 85, 85, 0.25);
+  cursor: pointer;
+}
+
+button:hover{
+  scale: 1.3;
+  background: #F2E8CF;
+  color: #222222;
+  border: 2px solid #444444;
+  transition: all 0.5s ease-in-out;
+}
+
+p{
+  margin-top: 50px;
+  font-size: x-large;
+  place-self: center;
+  color: white;
+}
+
+p:nth-of-type(2){
+  margin-top: 25px;
+  color: black;
+  font-size: xx-large
+}
