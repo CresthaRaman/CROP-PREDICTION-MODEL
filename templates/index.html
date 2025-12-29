@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html >
+<head>
+  <meta charset="UTF-8">
+  <title>Raman Shrestha - Crop Prediction Model</title>
+  <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+ <main>
+    <h1>CROP PREDICTION MODEL</h1>
+    <h3>Developed by Raman Shrestha</h3>
+    <form action="{{url_for('predict')}}" method="post">
+      <fieldset>
+      <legend>Features</legend>
+      <label>Nitrogen Level: </label><input type="number" min="0" step="1" name="Nitrogen" placeholder="Nitrogen Level" required><br><br>
+      <label>Phosphorus Level: </label><input type="number" min="0" step="1" name="Phosphorus" placeholder="Phosphorus Level" required><br><br>
+      <label>Potassium Level: </label><input type="number" min="0" step="1" name="Potassium" placeholder="Potassium Level" required><br><br>
+      <label>Temperature Level: </label><input type="number" min="0" step="0.01" name="Temperature" placeholder="Temperature in Celsius" required><br><br>
+      <label>Humidity Level: </label><input type="number" min="0" step="0.01"  name="Humidity" placeholder="Humidity in %" required><br><br>
+      <label>pH Value of Soil: </label><input type="number" min="0" step="0.01" name="pH" placeholder="pH value of the soil" required><br><br>
+      <label>Rainfall Level: </label><input type="number" min="0" name="Rainfall" placeholder="Rain in mm" required>
+      </fieldset>
+      <button type="submit">Predict</button>
+    </form>
+    <p>The Crop that is eligible for production is</p>
+    <p id="predictedCrop">{{ prediction_text }}</p>
+ </main>
+</body>
+</html>
