@@ -19,11 +19,14 @@ main{
 }
 
 h1{
-  font-size: 50px;
+  font-size: 44px;
   place-self: center;
   background: linear-gradient(to right, #386641, #6A994E, #A7C957, #BC4749);
   background-clip: text;
   color: transparent;
+  text-align: center;
+  padding: 25px;
+  width: 100vw;
 }
 
 h3{
@@ -117,4 +120,10 @@ p:nth-of-type(2){
   margin-top: 25px;
   color: black;
   font-size: xx-large
+}
+
+@media only screen and (min-width: 375px){
+  h1{
+    font-size: 50px;
+  }
 }
